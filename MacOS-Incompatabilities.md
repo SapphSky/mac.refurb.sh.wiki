@@ -1,5 +1,3 @@
-# Incompatibilities List
-
 You may find some versions of MacOS Recovery Mode will have some missing or unsupported binaries, making the script unavailable.
 We test with as many Mac models as possible to ensure compatibility across any device. Though, here are some known issues with versions we tested with.
 
